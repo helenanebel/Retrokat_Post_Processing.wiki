@@ -10,4 +10,5 @@ Nachdem die Konfigurationsdatei angepasst wurde, wird der Parameter zotero_updat
 Ein beispielhafter Befehl sieht so aus:
 <br/>
 nohup /usr/local/bin/zotero_harvester "--min-log-level=DEBUG" "--force-downloads" "--output-directory=/home/hnebel/[Name des Output-Ordners]" "--output-filename=[Name der Output-Datei]" "--config-overrides=skip_online_first_articles_unconditionally=true" "/usr/local/var/lib/tuelib/zotero-enhancement-maps/zotero_harvester.conf" "JOURNAL" "[Name des Abschnitts in der Konfigurationsdatei]"  &> [Name der Ausgabedatei für den Debug-Output des Zotero-Harvesters];
-
+<br/>
+Nach der Generierung der Daten wird geprüft, ob alle Datensätze erfolgreich erstellt wurden. Falls das der Fall ist, werden die Daten heruntergeladen.
