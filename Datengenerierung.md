@@ -6,3 +6,4 @@ Nachdem die Konfigurationsdatei angepasst wurde, wird der Parameter zotero_updat
   Das Skript generiert einen BASH-Befehl für jede einzelne Aufsatz-URL, die in einer JSON-Datei für die Zeitschrift hinterlegt wurde, und wartet jeweils, bis der letzte Befehl abgeschlossen wurde (im normalen Verfahren läuft die Verarbeitung teilweise parallel)
 - zotero_update_window = 333
   Das Skript generiert einen BASH-Befehl für jede einzelne Aufsatz-URL und fügt nach einer bestimmten Anzahl von Aufsätzen eine Wartezeit hinzu (relevant für Domains, die automatisierte Zugriffe blockieren)
+</br>
