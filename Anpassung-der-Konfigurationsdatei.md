@@ -13,7 +13,7 @@ Konfiguration des zotero_harvesters über folgende Parameter:
 - zotero_extraction_regex
   regulärer Ausdruck, der definiert, welche Webseiten an den Zotero-Translation-Server übergeben werden
 <br/>
-Anreicherungen, die vorgenommen werden, sind z.B.
+Anreicherungen, die vorgenommen werden, sind z.B.:
 - zotero_type = CRAWL
 - Hinzufügen der Zeitschriften-PPN zur Verknüpfung mit der übergeordneten Aufnahme
 - Hinzufügen des Zeitschriftentitels und der ISSN
