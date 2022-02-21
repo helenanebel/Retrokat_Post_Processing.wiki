@@ -9,7 +9,7 @@ Der Workflow bei der Bearbeitung einer Zeitschrift setzt sich aus folgenden Teil
 
 1. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Machbarkeitspr%C3%BCfung">Machbarkeitsprüfung</a>
 2. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Translatoranpassung">Translatoranpassung</a>
-3. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Anpassung-der-Konfigurationsdatei">Anpassung der Konfigurationsdatei.conf</a>
+3. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Anpassung-der-Konfigurationsdatei">Anpassung der Konfigurationsdatei</a>
 4. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Datengenerierung">Datengenerierung</a>
 5. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Post-Processing">Post-Processing</a>
 6. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Einspielen-in-die-Test-Datenbank">Einspielen in die Test-Datenbank</a>
