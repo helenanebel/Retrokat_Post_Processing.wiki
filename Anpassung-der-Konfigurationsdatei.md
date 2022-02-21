@@ -15,9 +15,15 @@ Konfiguration des zotero_harvesters über folgende Parameter:
 <br/>
 Anreicherungen, die vorgenommen werden, sind z.B.:
 - zotero_type = CRAWL
+
 - Hinzufügen der Zeitschriften-PPN zur Verknüpfung mit der übergeordneten Aufnahme
+
 - Hinzufügen des Zeitschriftentitels und der ISSN
+
 - Kennzeichnung von Rezensionen anhand eines regulären Ausdruckes, der auf den Titel matcht
+
 - Hinzufügen einer Sondersammelgebiets-Kennzeichnung
+
 - Einschränkung der Zulässigen Sprachen & Ermittlungsmethode, mit der die Sprache des Artikels bestimmt wird (von Zotero übernommene Daten oder Spracherkennung)
+
 - Definition von Titeln, für die keine Daten generiert werden
