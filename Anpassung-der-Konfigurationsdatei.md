@@ -33,3 +33,5 @@ Anreicherungen, die vorgenommen werden, sind z.B.
 - Einschränkung der Zulässigen Sprachen & Ermittlungsmethode, mit der die Sprache des Artikels bestimmt wird (von Zotero übernommene Daten oder Spracherkennung)
 
 - Definition von Titeln, für die keine Daten generiert werden
+
+Nach der Anpassung der Konfigurationsdatei findet die <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Datengenerierung">Datengenerierung</a> statt.
