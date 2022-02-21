@@ -15,3 +15,4 @@ Diese dient als Basis für die Identifikation einer Vielzahl zugehöriger Daten:
 - der Liste bereits vorhandener Datensätze
 
 - der zusätzlichen JSON-Daten
+
