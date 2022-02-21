@@ -7,7 +7,7 @@ Die so generierten Daten werden mithilfe der in diesem Projekt enthaltenen, spez
 
 Der Workflow bei der Bearbeitung einer Zeitschrift setzt sich aus folgenden Teilschritten zusammen:
 
-1. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Workflow">Machbarkeitsprüfung</a>
+1. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Machbarkeitspr%C3%BCfung">Machbarkeitsprüfung</a>
 2. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Translatoranpassung">Translatoranpassung</a>
 3. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Workflow">Anpassung der zotero_harvester.conf</a>
 4. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Workflow">Datengenerierung</a>
