@@ -2,3 +2,4 @@ Die Anpassung der Translator wird in Scaffold, der Entwicklungsumgebung von Zote
 In dieser Umgebung ist es möglich, einzelne Translator zu editieren und zu testen. Hier können auch neue Translator entworfen werden.
 Falls für eine Webseite kein Translator angeboten wird, muss ein neuer Translator entworfen werden, dessen Target [ein regulärer Ausdruck, der auf URLs passt] auf die gegebene URL matcht. In den meisten Fällen können bereits vorhandene Translator, die Webseiten mit ähnlicher Gestaltung scrapen, adaptiert werden.
 Falls ein geeigneter Translator entwickelt werden kann, wird die <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Machbarkeitspr%C3%BCfung">Machbarkeitsprüfung</a> fortgesetzt.
+In anderen Fällen ist eine alternative Herangehensweise, z.B. über den Download von BibTex-Dateien, notwendig.
