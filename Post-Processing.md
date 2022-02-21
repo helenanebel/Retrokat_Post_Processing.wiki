@@ -16,4 +16,7 @@ Diese dient als Basis für die Identifikation einer Vielzahl zugehöriger Daten:
 
 - der zusätzlichen JSON-Daten
 
+Das Skript fragt darüber hinaus die oben genannten Daten ab, falls diese noch nicht in den entsprechenden Konfigurationsdateien hinterlegt sind.
+Außerdem werden, falls im dafür vorgesehenen Ordner csv-Daten zu der Zeitschrift vorhanden sind, Zuordnungsdateien für die Zuordnung zusätzlicher Links zu einer weiteren Manifestation auf JSTOR generiert.
+Falls bei bereits an der Zeitschriften-Online-Ausgabe im Katalog vorhandenen Datensätzen, die über eine SRU-Abfrage gefunden werden, die URLs oder DOIs fehlen, werden zusätzlich Dateien generiert, in denen diese Aufätze und für die Zuordnung relevante Kriterien (Jahr, Band, Ausgabe, Seitenzahl, Autor, DOI falls vorhanden) enthalten sind.
 <h2><a href="https://github.com/helenanebel/Retrokat_Post_Processing/blob/master/transform_MARCXML.py">transform_MARCXML.py</a></h2>
