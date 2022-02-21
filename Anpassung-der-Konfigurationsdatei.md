@@ -1,4 +1,5 @@
 Die Konfigurationsdatei <a href="https://github.com/helenanebel/Retrokat_Post_Processing/blob/master/zotero_harvester.conf">zotero_harvester.conf</a> dient der Datengenerierung und der spezifischen Datenanreicherung durch den zotero_harvester auf Zeitschriftenebene. Zusätzlich werden einige globale Parameter definiert.
+Die Konfigurationsdatei enthält für jede Zeitschrift einen spezifischen Abschnitt.
 <br/>
 Konfiguration des zotero_harvesters über folgende Parameter:
 - zotero_type = CRAWL
@@ -16,6 +17,9 @@ Konfiguration des zotero_harvesters über folgende Parameter:
 
 - zotero_extraction_regex
   regulärer Ausdruck, der definiert, welche Webseiten an den Zotero-Translation-Server übergeben werden
+
+- zotero_update_window
+  zweckentfremdeter Parameter, der der Kennzeichnung der aktuell für die Datengenerierung relevanten Zeitschriften dient
 
 <br/>
 Anreicherungen, die vorgenommen werden, sind z.B.
