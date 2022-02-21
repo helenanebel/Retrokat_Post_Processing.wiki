@@ -16,5 +16,5 @@ Relevante Daten sind:
 - Kennzeichnung, ob es sich um einen lizenzfreien Artikel handelt
 
 Falls alle vorhandenen relevanten Daten in korrekter Form übernommen werden, erfolgt als nächstes die <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Anpassung-der-Konfigurationsdatei">Anpassung der Konfigurationsdatei</a>.
-Falls die Daten unvollständig oder fehlerhaft übernommen werden oder kein Translator vorhanden ist, findet eine <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Translatorpr%C3%BCfung">Translatorprüfung</a> statt.
+Falls die Daten unvollständig oder fehlerhaft übernommen werden oder kein Translator vorhanden ist, findet eine <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Translatoranpassung">Translatoranpassung</a> statt.
 
