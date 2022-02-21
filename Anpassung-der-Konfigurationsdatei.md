@@ -4,16 +4,22 @@ Konfiguration des zotero_harvesters über folgende Parameter:
 - zotero_type = CRAWL
   der zotero_harvester übernimmt ausgehend von der Einstiegsseite alle URLs aus den gefundenen Seiten, die dem regulären Ausdruck   
   zotero_crawl_url_regex entsprechen
+
 - zotero_url
   URL zur Einstiegsseite
+
 - zotero_crawl_url_regex
   regulärer Ausdruck, der definiert, welchen Links der Zotero-Harvester folgt
+
 - zotero_max_crawl_depth
   Anzahl der Links, gerechnet ab der Einstiegsseite, denen der Zotero-Harvester folgt
+
 - zotero_extraction_regex
   regulärer Ausdruck, der definiert, welche Webseiten an den Zotero-Translation-Server übergeben werden
+
 <br/>
-Anreicherungen, die vorgenommen werden, sind z.B.:
+Anreicherungen, die vorgenommen werden, sind z.B.
+
 - zotero_type = CRAWL
 
 - Hinzufügen der Zeitschriften-PPN zur Verknüpfung mit der übergeordneten Aufnahme
