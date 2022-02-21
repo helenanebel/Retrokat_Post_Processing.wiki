@@ -7,3 +7,7 @@ Nachdem die Konfigurationsdatei angepasst wurde, wird der Parameter zotero_updat
 - zotero_update_window = 333
   Das Skript generiert einen BASH-Befehl für jede einzelne Aufsatz-URL und fügt nach einer bestimmten Anzahl von Aufsätzen eine Wartezeit hinzu (relevant für Domains, die automatisierte Zugriffe blockieren)
 </br>
+Ein beispielhafter Befehl sieht so aus:
+<br/>
+nohup /usr/local/bin/zotero_harvester "--min-log-level=DEBUG" "--force-downloads" "--output-directory=/home/hnebel/[Name des Output-Ordners]" "--output-filename=[Name der Output-Datei]" "--config-overrides=skip_online_first_articles_unconditionally=true" "/usr/local/var/lib/tuelib/zotero-enhancement-maps/zotero_harvester.conf" "JOURNAL" "[Name des Abschnitts in der Konfigurationsdatei]"  &> [Name der Ausgabedatei für den Debug-Output des Zotero-Harvesters];
+
