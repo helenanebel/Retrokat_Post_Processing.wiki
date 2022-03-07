@@ -8,3 +8,5 @@
 8. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Dublettenprüfung">Dublettenprüfung</a>
 9. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Einspielen-in-die-Produktivdatenbank">Einspielen in die Produktivdatenbank</a>
 10. <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Nachbearbeitung-in-der-Produktivdatenbank">Nachbearbeitung in der Produktivdatenbank</a>
+A.1 <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Verlinkung-zum-rezensierten-Werk">Verlinkung zum rezensierten Werk</a>
+A.2 <a href="https://github.com/helenanebel/Retrokat_Post_Processing/wiki/Erg%C3%A4nzung-von-Links-zu-JSTOR">Ergänzung von Links zu JSTOR</a>
