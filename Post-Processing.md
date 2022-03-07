@@ -4,6 +4,7 @@ Dieses Skript stößt den gesamten Prozess an und nimmt als Eingabe die ZEDER-ID
 <br/>
 Diese dient als Basis für die Identifikation einer Vielzahl zugehöriger Daten:
 <br/>
+
 - die Identifikation der korrekten übergeordneten PPNs
 
 - der zu erschließenden Jahrgänge
